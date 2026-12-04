@@ -42,7 +42,7 @@ GenshinLauncher 是一个使用 **WPF + .NET 10** 重构的《原神》第三方
 - 深色/浅色跟随系统、托盘运行、低占用/高性能模式；
 - 提供 Inno Setup 安装包，支持自定义目录、快捷方式和自动安装前置。
 
-> 本仓库用于维护**使用文档、免责声明、来源说明和项目展示**；安装包或源码是否公开由发布者决定。文档中的路径、版本号和日志字段对应 **1.0.x** 版本。
+> 本仓库维护使用文档、免责声明、来源说明和项目展示；安装包与插件源码发布在 [Releases](https://github.com/daoqishul/GenshinLauncher/releases)。文档中的路径、版本号和日志字段对应 **1.0.x** 版本。
 
 ## 界面截图
 
@@ -142,6 +142,16 @@ GenshinLauncher 是一个使用 **WPF + .NET 10** 重构的《原神》第三方
 
 ```text
 GenshinLauncher_Setup_1.0.exe
+```
+
+下载：
+
+**[GitHub Releases](https://github.com/daoqishul/GenshinLauncher/releases/latest)**
+
+SHA256：
+
+```text
+D1F3D449091314168E1BFAFF6E845E56C7918BEDE9D307FACC69105D43EF302F
 ```
 
 安装流程：

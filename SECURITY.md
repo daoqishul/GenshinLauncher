@@ -2,40 +2,27 @@
 
 ## 报告问题
 
-如果你发现安全问题（例如账号数据泄露、安装包被篡改、任意代码执行、依赖漏洞），请不要在公开 Issue 中贴出利用细节或真实账号数据。
+如果你发现安全问题（例如权限提升、任意代码执行、发布包被篡改、依赖漏洞），请不要在公开 Issue 中贴出可直接利用的细节或任何个人数据。请使用本仓库 GitHub 的 **Security → Report a vulnerability**（私密漏洞报告）功能联系维护者。
 
-请通过仓库 Issue 私下联系维护者，或使用 GitHub 的私密漏洞报告功能（如果仓库启用了 Security Advisories）。
+## 数据与日志
 
-## 敏感数据
+当前版本不提供账号登录或签到，不会主动收集或上传账号数据。请注意：
 
-本项目的以下文件包含敏感信息：
+- `%LOCALAPPDATA%\GenshinLauncher\fps_config.json` 保存本机路径和界面设置；
+- 插件目录下的 `*.log`（如 `heartbeat.log`、`injection.log`）可能包含游戏路径、DLL 路径等信息；
+- 截图可能显示 Windows 用户名、游戏路径等内容。
 
-- `game_accounts.json`：DPAPI 加密的 Cookie / 游戏 SDK 数据；
-- `fps_config.json`：可能包含游戏路径和账号相关配置；
-- `injection.log` / `FufuExtras.log`：可能包含游戏路径、UID、DLL 路径；
-- 截图：可能包含 UID、账号名、Cookie。
+提交 Issue、日志或截图前请脱敏：删除 UID、用户名、完整路径、Cookie、token 等敏感信息。不要上传自己的运行时配置或日志。
 
-提交日志/截图前请脱敏：
+## 发布包
 
-- 删除 UID；
-- 删除 Cookie、token、account_id；
-- 删除本机用户名和完整路径（如无必要）；
-- 不要上传 `game_accounts.json`。
+- 发布包未签名，SmartScreen 可能提示；
+- 只从本仓库 Releases 下载，并核对发布页提供的 SHA-256；
+- 不要运行来自“增强版”“破解版”或来源不明的重打包版本；
+- 应用本身不包含自动更新功能，请自行留意官方发布记录。
 
-## 安装包
+## 第三方插件
 
-- 安装包未签名，SmartScreen 可能警告；
-- 只从可信来源下载；
-- 使用发布页提供的 SHA256 校验；
-- 不要运行“增强版”“破解版”或来源不明的重打包。
-
-## 账号安全
-
-- 不要在第三方网站输入米游社密码/验证码；
-- 不要将 Cookie 发给他人；
-- 不要使用他人账号；
-- 发现异常登录时立即修改密码并检查设备。
-
-## 依赖与更新
-
-第三方组件（.NET、WebView2、Fufu 插件、Inno Setup）请保持更新。游戏版本更新后，Pattern/Offset 可能失效；不要为了“兼容”而从不明来源下载替换 DLL。
+- 完整版 `FufuLauncher.UnlockerIsland.dll` 和轻量版 `YuanShen-UnlockerLite.dll` 是独立第三方组件，行为、兼容性和许可由各自作者决定；
+- 游戏版本更新后 Hook / Pattern 可能失效。不要为了“兼容”而从不明来源下载替换 DLL；
+- 自定义 DLL 由用户自行添加，风险由用户承担。

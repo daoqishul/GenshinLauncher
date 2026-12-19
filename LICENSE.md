@@ -1,28 +1,51 @@
-# 文档许可证
+# 许可证
 
-本仓库中的**文档、截图和说明文字**（README、docs/、CHANGELOG 等）采用：
+Copyright (c) 2026 GenshinLauncher contributors
 
-**Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)**
+本仓库采用分范围许可：
 
-- 许可证全文：<https://creativecommons.org/licenses/by-sa/4.0/legalcode>
-- 人类可读摘要：<https://creativecommons.org/licenses/by-sa/4.0/>
+## 1. 项目源代码 — MIT License
 
-你可以自由复制、转载、修改文档，但需要：
+`src/` 下由 GenshinLauncher 项目作者编写的源代码采用 MIT License：
 
-1. 标明出处和作者；
-2. 以相同许可证共享修改后的文档；
-3. 不暗示作者或项目为你背书。
+```text
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-## 软件组件
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-本仓库**不包含** GenshinLauncher 的可执行文件、安装包或插件 DLL 的再分发授权。软件及其插件包含不同许可证的组件：
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
 
-- 帧率解锁核心思路：MIT（34736384/genshin-fps-unlock）；
-- Fufu 插件/Hook：AGPL-3.0（FufuLauncher/FufuLauncher.UnlockerIsland）；
-- 其他第三方组件：见 [来源与致谢](docs/来源与致谢.md)。
+## 2. 文档与截图 — CC BY-SA 4.0
 
-如果你再分发安装包或插件 DLL，必须同时遵守上述许可证，特别是 AGPL-3.0 的源代码提供义务。
+`README.md`、`docs/`、`CHANGELOG.md` 等文档和截图采用
+[Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/)。
+转载或修改时请保留出处和许可说明。
+
+## 3. 第三方组件
+
+以下内容**不属于**本项目 MIT / CC BY-SA 许可的覆盖范围，而是保留各自原作者的许可：
+
+- `third_party/FufuLauncher.UnlockerIsland/` 及其随包分发的 `FufuLauncher.UnlockerIsland.dll`：
+  [FufuLauncher/FufuLauncher.UnlockerIsland](https://github.com/FufuLauncher/FufuLauncher.UnlockerIsland)，**AGPL-3.0**。许可证全文位于 `third_party/FufuLauncher.UnlockerIsland/LICENSE`。
+- `src/wpf/Launcher.App/Plugins/YuanShen-UnlockerLite/`：YuanShen-UnlockerLite（作者 ChengChe-yi），权利归原作者所有；本项目没有为其额外授予任何许可。
+- NuGet 依赖（Microsoft.WindowsAppSDK.*、Microsoft.Windows.SDK.BuildTools 等）和 .NET 运行时保留 Microsoft 的原有许可。
+- 旧版本引用的 genshin-fps-unlock 等第三方项目保留各自许可。
+
+完整版权与许可说明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 ## 商标
 
-文档中出现的游戏、公司和产品名称归其权利人所有，仅用于说明兼容性，不构成授权或背书。
+游戏、公司、插件和产品名称归其各自权利人所有，仅用于说明兼容性和来源，不构成授权、合作或背书。

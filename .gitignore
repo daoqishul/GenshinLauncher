@@ -1,18 +1,24 @@
-# 本地配置与账号数据
+# .NET build output
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# Runtime config, logs and local data
 fps_config.json
-game_accounts.json
-
-# 日志
 *.log
+game_accounts.json
+startup_error.log
 
-# 安装包构建产物
-installer/output/
-installer/stage/
-installer/test-output/
-installer/test-install/
-
-# 系统/编辑器
-.DS_Store
-Thumbs.db
+# Visual Studio / editors
+.vs/
 .vscode/
 .idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local release artifacts
+artifacts/
+*.zip
+*.sha256

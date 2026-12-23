@@ -1,6 +1,6 @@
 # GenshinLauncher
 
-**原生 WinUI 3 原神启动器 · 官方 Fufu 完整版 / 轻量版插件 · 便携版**
+**原生 WinUI 3 原神启动器 ·   轻量版插件 · 便携版**
 
 [![Windows](https://img.shields.io/badge/Windows-10%201809%2B%20x64-0078D4?logo=windows)](https://github.com/daoqishul/GenshinLauncher/releases/latest)
 [![.NET](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet)](https://dotnet.microsoft.com/)

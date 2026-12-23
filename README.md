@@ -12,7 +12,7 @@
 
 ## 这是什么
 
-GenshinLauncher 是一个用 **C# / WinUI 3** 重写的原神第三方启动器。它不登录账号、不签到、不联网检查更新，只做三件事：
+GenshinLauncher 是一个用 **C# / WinUI 3** 重写的原神第三方启动器。它不登录账号、不签到、不联网检查更新
 
 1. 用你指定的原神可执行文件启动游戏；
 2. 在启动时注入你选择的官方插件；
@@ -24,31 +24,6 @@ GenshinLauncher 是一个用 **C# / WinUI 3** 重写的原神第三方启动器�
 
 - **3.7.0** — 2026-12-19
 - 发布包：Windows x64 便携版 ZIP（解压即用）
-- 插件：完整版 **FufuLauncher.UnlockerIsland 1.7.3**（游戏 7.3）+ 轻量版 **YuanShen-UnlockerLite 7.2.2**
-- 详细变更见 [CHANGELOG.md](CHANGELOG.md)
-
-## 功能
-
-### 插件页
-
-- 读取完整版 `Plugins/config.ini` 的全部配置段，自动生成 **62 个功能项**（除 `General`、`DEV` 元数据段）。
-- 支持的 INI 类型：
-  - `bool` — 开关
-  - `int` / `float` — 数值输入框
-  - `string` — 文本输入框（可解析为数字时自动用数值框）
-  - `key` — 热键下拉选择
-- 所有修改都直接写回 `Value`，由插件自身热重载配置，不存在第二份功能配置。
-- 本地搜索：输入插件名、帧率、设置关键词可以定位到卡片，并自动滚动、发光高亮。
-- 设置页有 **插件模式 → 启用轻量版插件** 开关：
-  - 关闭（默认）：只显示并注入完整版 Fufu 插件；
-  - 启用：只显示并注入 `YuanShen-UnlockerLite`，只列出轻量版的 8 个功能，同时隐藏“自定义 DLL”入口；
-  - 两个插件的 DLL 与配置文件分别保存在独立目录，注入列表始终只保留其中一个。
-- 完整版模式下保留“自定义 DLL”入口；轻量版模式下不显示。旧版基础插件不再单独分发，它们的功能已包含在完整版插件的 INI 中。
-- **没有检查更新、自动检查、版本比较、源码下载或插件自动更新功能。**
-
-| 完整版（62 项） | 轻量版（8 项） |
-| --- | --- |
-| ![完整版](docs/images/plugins-full.png) | ![轻量版](docs/images/plugins-lite.png) |
 
 ### 启动与设置
 
@@ -60,39 +35,9 @@ GenshinLauncher 是一个用 **C# / WinUI 3** 重写的原神第三方启动器�
 - 关闭到托盘、挂起加载
 - DLL 注入列表（原生 Win32 文件对话框选择自定义 DLL）
 - 原生 WinUI 3 NavigationView 侧栏、Mica 背景、固定 1044×550 窗口
-- 配置保存到 `%LOCALAPPDATA%\GenshinLauncher\fps_config.json`
-
-### 托盘与极低占用模式
-
-- 关闭主窗口默认隐藏到托盘
-- 原生 Win32 托盘菜单，跟随系统深浅色：
-  - 启动游戏
-  - 插件勾选（与插件页卡片同步）
-  - 极低占用模式
-  - 退出
-- **极低占用模式**：隐藏窗口，把进程优先级降为 Idle，回收工作集；可从托盘菜单或设置页切换。
-
-### 已移除的旧功能
-
-- 账号登录、Cookie、签到、扫码、米游社登录
-- WPF 版本的安装程序、自动下载运行库、旧版基础插件 DLL
-- 插件更新检查 / 自动更新 / 上游源码下载与缓存
-- 个性化主题、主题色、字体等旧设置
-
-> 旧版本 (`v1.0.0` / `v1.0.1`) 的 Release 保留在 GitHub 发布历史中，仅作为历史记录；当前 `3.7.0` 源码与便携包不再包含上述已移除功能。
-
-## 下载
-
-前往 [Releases](https://github.com/daoqishul/GenshinLauncher/releases/latest) 下载最新便携版。
-
-发布资产：
-
-- `GenshinLauncher_v3.7.0_win-x64_portable.zip` — 便携版，解压到任意目录
-- `GenshinLauncher_v3.7.0_win-x64_portable.zip.sha256` — SHA-256 校验文件
-
-发布包未签名，SmartScreen 可能提示。请只从本仓库 Releases 下载，并使用 SHA-256 校验。
-
-## 运行要求
+- 配置保存到
+-  `%LOCALAPPDATA%\GenshinLauncher\fps_config.json`
+运行要求：
 
 - Windows 10 1809 及以上 / Windows 11，x64
 - [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0)

@@ -1,6 +1,6 @@
 # GenshinLauncher
 
-**原生 WinUI 3 原神启动器 ·   轻量版插件 · 便携版**
+**原生 WinUI 3 原神启动器 ·   多功能插件 · 便携版**
 
 [![Windows](https://img.shields.io/badge/Windows-10%201809%2B%20x64-0078D4?logo=windows)](https://github.com/daoqishul/GenshinLauncher/releases/latest)
 [![.NET](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet)](https://dotnet.microsoft.com/)
@@ -8,7 +8,8 @@
 
 > 第三方工具，与 HoYoverse / miHoYo 无关联，未获官方授权。使用前请阅读 [免责声明](#免责声明)。
 
-![GenshinLauncher 完整版插件页](docs/images/plugins-full.png)
+<img width="1106" height="614" alt="image" src="https://github.com/user-attachments/assets/bce8735e-4287-4114-a7c5-fc731efc1f5d" />
+
 
 ## 这是什么
 

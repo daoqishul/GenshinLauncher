@@ -8,7 +8,8 @@
 
 > 第三方工具，与 HoYoverse / miHoYo 无关联，未获官方授权。使用前请阅读 [免责声明](#免责声明)。
 
-<img width="1106" height="614" alt="image" src="https://github.com/user-attachments/assets/bce8735e-4287-4114-a7c5-fc731efc1f5d" />
+<img width="1106" height="614" alt="image" src="https://github.com/user-attachments/assets/818323ab-9f37-4c00-82b1-911b4d6b6bb3" />
+
 
 
 ## 这是什么

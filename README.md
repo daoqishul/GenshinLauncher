@@ -1,6 +1,6 @@
-# GenshinLauncher
+# GenshinLauncher7.3 V3.1
 
-**原生 WinUI 3 原神启动器 ·   多功能插件 · 便携版**
+**原生 WinUI 3 原神启动器 ·   多功能插件 
 
 [![Windows](https://img.shields.io/badge/Windows-10%201809%2B%20x64-0078D4?logo=windows)](https://github.com/daoqishul/GenshinLauncher/releases/latest)
 [![.NET](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet)](https://dotnet.microsoft.com/)
@@ -137,8 +137,17 @@ Value = 120
 - 注入、解帧、修改视场角或修改游戏行为可能违反游戏服务条款，存在账号封禁、游戏崩溃、数据异常等风险。是否使用及由此产生的后果由你自行承担。
 - 作者不对账号、设备、数据、时间或任何间接损失负责。
 - 请勿用于商业代练、账号交易、外挂分发或其他违法违规用途。
-- 发布包未签名；请从本仓库 Releases 下载并校验 SHA-256，不要使用来源不明的重打包版本。
+- 发布包未签名；请从本官方仓库 Releases 下载ZIP，不要使用来源不明的重打包版本，如被来源不明的版本下载使用被盗号控制本人一概不负责。
 
 ## 关键词 / Keywords
 
 `Genshin Impact`, `YuanShen`, `WinUI 3`, `.NET 10`, `FufuLauncher`, `UnlockerIsland`, `YuanShen-UnlockerLite`, `FPS unlock`, `portable launcher`, `原神启动器`, `帧率解锁`, `视场角`, `插件`, `轻量版`
+
+
+##再次说明
+本人不制作任何暴力插件，仅此优化游戏轻微体验请不要跳脸绿玩的玩家
+后续更新和启动器插件功能都为个人研究开发，本人不参与任何行动或组织更不是前启动器的任何一名制作者
+如被封号或者其它处罚行为本人概不负责重要的事情说三遍被封号或者其它处罚行为本人概不负责！被封号或者其它处罚行为本人概不负责！被封号或者其它处罚行为本人概不负责！
+如果想要快一点的更新或者新功能请打lssuse或者给我打款QQ3772551524
+如果原神制作组或玩家有必要时请联系邮箱3772551524@qq.com进行说明谢谢
+现插件7.3都为前启动器FuFu一些功能我都进行了改动比如帧率可无视版本更新合成台随地用
